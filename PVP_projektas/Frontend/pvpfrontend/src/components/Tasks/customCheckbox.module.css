@@ -1,0 +1,68 @@
+.container:not(:last-of-type) {
+  margin-bottom: 24px;
+}
+
+.container {
+  display: block;
+}
+
+.visible {
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+
+.invisible {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.container input[type="checkbox"] {
+  margin-right: 12px;
+  display: none;
+  min-width: 20px;
+  min-height: 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.6;
+  background-color: pink;
+}
+
+.container input[type="checkbox"]:checked {
+  opacity: 0.3;
+  accent-color: #000;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  margin: 0 24px 0 16px;
+}
+
+.heading {
+  padding: 8px 24px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  justify-content: space-between;
+
+  img {
+    height: 16px;
+    margin-right: 12px;
+  }
+  p {
+    margin: 0px;
+  }
+}
+
+.leftContent {
+  display: flex;
+  align-items: center;
+}
+
+.time {
+  font-size: 0.8rem;
+}

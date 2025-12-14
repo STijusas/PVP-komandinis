@@ -1,0 +1,23 @@
+.footer {
+  height: 80px;
+  background-color: white;
+  padding: 0px 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.left-text {
+  text-align: left;
+}
+
+.right-text {
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 0px 16px;
+  }
+}

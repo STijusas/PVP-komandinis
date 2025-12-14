@@ -1,0 +1,27 @@
+.container {
+  display: flex;
+  gap: 32px;
+}
+
+.fieldContainer {
+  flex: 1;
+  gap: 32px;
+}
+
+.timingContainer {
+  flex: 1;
+}
+
+.button {
+  width: 220px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    display: block;
+  }
+
+  .fieldContainer {
+    margin-bottom: 32px;
+  }
+}

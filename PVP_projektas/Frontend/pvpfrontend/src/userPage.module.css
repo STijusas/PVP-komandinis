@@ -1,0 +1,10 @@
+.nameContainer {
+  margin: 140px auto 64px auto;
+  text-align: center;
+  font-size: 48px;
+}
+
+.settingsContainer {
+  background-color: white;
+  padding: 32px 0px;
+}

@@ -1,0 +1,59 @@
+.input-container {
+  max-width: 480px;
+  display: flex;
+  padding: 8px 16px;
+  background-color: white;
+  border: transparent 2px solid;
+  border-radius: 8px;
+}
+
+.main-container {
+  margin-bottom: 24px;
+}
+
+.input-container:focus-within {
+  border: black 2px solid;
+}
+
+.icon {
+  padding: 10px;
+  width: 24px;
+  height: 24px;
+  text-align: center;
+}
+
+.eye-icon {
+  cursor: pointer;
+  opacity: 0.6;
+}
+
+.input-field {
+  background-color: transparent;
+  border: 0px;
+  width: 100%;
+  outline: none;
+  font-size: 20px;
+  margin-left: 8px;
+}
+
+.input-field::placeholder {
+  color: #737577;
+}
+
+.error {
+  font-size: 12px;
+  padding-top: 10px;
+  text-align: left;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus,
+select:-webkit-autofill,
+select:-webkit-autofill:hover,
+select:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px #ffffff inset !important;
+}

@@ -1,0 +1,41 @@
+.checkoutContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: auto;
+  width: 60%;
+}
+
+.bottom-image {
+  position: absolute;
+  bottom: 0px;
+  left: 0;
+  width: 100%;
+  z-index: 1;
+}
+
+.paymentPage {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+}
+
+.discountImg {
+  width: 20%;
+  left: 70%;
+  top: 28%;
+  position: absolute;
+  z-index: 3;
+}
+
+.discount {
+  font-weight: 600;
+}
+
+.discountCode {
+  opacity: 0.6;
+}
+
+.checkoutWhite {
+  background-color: white;
+}

@@ -1,0 +1,94 @@
+.SignUpForm {
+  color: #16191c;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  width: 100%;
+  text-align: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.LeftSection {
+  text-align: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  padding-bottom: 24px;
+}
+
+.RightSection {
+  text-align: center;
+  background-color: #f2f2f2;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  padding: 0px 16px 48px;
+}
+
+.SignUpForm h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+.SignUpForm h1 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.SignUpForm p {
+  max-width: 240px;
+  font-size: 16px;
+  font-weight: 400;
+  margin-top: 0px;
+  margin-bottom: 24px;
+}
+
+.SignUpForm .error {
+  font-size: 12px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.bottom-image {
+  position: absolute;
+  bottom: 0px;
+  left: 0;
+  width: 100%;
+  z-index: 1;
+}
+
+.logo-form {
+  position: absolute;
+  top: 5%;
+  left: 10%;
+  height: 32px;
+}
+
+.SignUpForm .errorMessage {
+  background-color: rgba(244, 129, 108, 0.3);
+  padding: 8px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.SignUpForm .errorMessage p {
+  max-width: 100%;
+  color: #840000;
+  font-weight: 600;
+  margin: 0px;
+}
+
+@media (max-width: 768px) {
+  .logoLink-form {
+    margin-bottom: 64px;
+  }
+  .SignUpForm {
+    display: block;
+  }
+}

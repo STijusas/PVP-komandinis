@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\PVP_Backend.props" />
+</Project>

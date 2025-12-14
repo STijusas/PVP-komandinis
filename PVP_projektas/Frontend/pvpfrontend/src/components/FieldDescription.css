@@ -1,0 +1,31 @@
+.heading {
+  display: flex;
+  align-items: center;
+  border-radius: 4px;
+  padding: 10px 24px;
+  margin-bottom: 16px;
+}
+
+.icon {
+  height: 28px;
+}
+
+.title {
+  font-size: 20px;
+  margin: 0px;
+}
+
+.descr {
+  text-align: justify;
+  line-height: 24px;
+}
+
+.formInput {
+  display: inline-block;
+}
+
+@media (max-width: 768px) {
+  .formInput {
+    width: 100%;
+  }
+}

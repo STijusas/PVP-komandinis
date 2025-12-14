@@ -1,0 +1,176 @@
+.callToAction {
+  max-width: 800px;
+  padding: 0px 32px;
+  text-align: center;
+}
+
+.callToAction h1 {
+  font-size: 80px;
+  margin: 16px 0px;
+}
+
+h3 {
+  font-size: 24px;
+  font-weight: 400;
+  margin: 0px;
+  line-height: 36px;
+}
+
+.buttonDescr {
+  margin-top: 56px;
+  font-size: 14px;
+}
+
+.icon {
+  height: 32px;
+  width: 32px;
+  vertical-align: center;
+  padding: 0px;
+  margin-right: 12px;
+}
+
+.callToAction .primaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.descrContent {
+  background-color: white;
+  padding: 40px 64px 40px;
+  text-align: center;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(calc(50% - 16px), 1fr));
+  gap: 32px;
+  max-width: 1200px;
+  margin: 32px auto 0px;
+}
+
+.mainContent {
+  position: relative;
+  background-image: url("../pictures/bubbles_main.png");
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  padding-bottom: 5%;
+  padding-top: 10%;
+}
+
+.callToAction {
+  max-width: 800px;
+  margin: 0 auto; /* Adjust margin as needed */
+  padding: 0px 64px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .fields {
+    grid-template-columns: 1fr;
+  }
+}
+/* Po home page css naujinimai */
+
+.buttonGroup {
+  background-color: white;
+  padding: 32px 0; /* Adjust margin as needed */
+}
+
+.buttonGroup button {
+  background-color: #fad36d;
+  border: none;
+  border-radius: 16px;
+  padding: 12px 32px;
+  cursor: pointer;
+  margin: 20px auto;
+  text-align: left;
+  width: 80%;
+  height: 64px;
+  display: flex;
+  align-items: center;
+}
+
+.expandBtnText {
+  font-size: 1.4rem;
+  margin: auto 0 auto 1.2rem;
+}
+
+.expandedContent {
+  border: none;
+  border-radius: 5px;
+  padding: 15px;
+  margin-top: 15px;
+  width: 76%;
+  text-align: left;
+  display: block;
+  margin: 20px auto;
+}
+
+.notificationContainer,
+.notificationContainerSmall {
+  margin: auto;
+  width: 80%;
+  background-color: #f9f6ee;
+  text-align: center;
+  padding: 48px 16px;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  max-width: 600px;
+}
+
+.notificationContainerSmall {
+  padding: 24px 16px;
+}
+
+.bubblesImg {
+  position: absolute;
+  left: 0;
+  width: 100%;
+}
+
+.paymentTitle,
+.paymentDescr,
+.paymentQuestion {
+  margin: 0;
+}
+
+.paymentTitle {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.paymentQuestion {
+  margin-top: 32px;
+  font-weight: bold;
+}
+
+.paymentButton {
+  margin: 12px auto 0 auto !important;
+}
+
+@media (max-width: 768px) {
+  .bubblesImg {
+    opacity: 0;
+  }
+}
+
+.completedText {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.notificationBtn {
+  margin: 0 0 16px 0;
+}
+
+.daysLeftText {
+  font-weight: bold;
+}
+
+.refundsText {
+  font-size: 12px;
+}

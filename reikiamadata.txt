@@ -1,0 +1,77 @@
+DROP TABLE IF EXISTS achieves;
+DROP TABLE IF EXISTS User_Progress;
+DROP TABLE IF EXISTS gets;
+DROP TABLE IF EXISTS Client;
+DROP TABLE IF EXISTS Task;
+DROP TABLE IF EXISTS Settings;
+DROP TABLE IF EXISTS Achievement;
+
+CREATE TABLE Achievement
+(
+    name varchar(255),
+    description varchar(255),
+    sticker varchar(255),
+    id_Achievement int IDENTITY(1,1) PRIMARY KEY
+);
+
+CREATE TABLE Settings
+(
+    daily_tasks bit,
+    monthly_tasks bit,
+    yearly_tasks bit,
+    goal char(13),
+    id_Settings int IDENTITY(1,1) PRIMARY KEY,
+    CONSTRAINT CHK_Settings_Goal CHECK (goal IN ('Sports', 'Personal', 'Home', 'Entertainment'))
+);
+
+CREATE TABLE Task
+(
+    name nvarchar(255),
+    progress int,
+    [date] date,
+    category varchar(255),
+    timing varchar(255),
+    id_Task int IDENTITY(1,1) PRIMARY KEY,);
+
+CREATE TABLE Client
+(
+    name varchar(255),
+    email varchar(255),
+    phone varchar(255),
+    nickname varchar(255),
+    password varchar(255),
+    role int,
+    id_Client int IDENTITY(1,1) PRIMARY KEY,
+    fk_Settingsid_Settings int NULL,
+   
+    CONSTRAINT FK_User_Settings FOREIGN KEY(fk_Settingsid_Settings) REFERENCES Settings (id_Settings)
+);
+
+CREATE TABLE gets
+(
+    fk_Taskid_Task int,
+    fk_Userid_User int,
+    PRIMARY KEY(fk_Taskid_Task, fk_Userid_User),
+    CONSTRAINT FK_gets_Task FOREIGN KEY(fk_Taskid_Task) REFERENCES Task (id_Task)
+);
+
+CREATE TABLE User_Progress
+(
+    tasks_done int,
+    achievement_count int,
+    sports float,
+    personal float,
+    home float,
+    entertainment float,
+    id_User_Progress int IDENTITY(1,1) PRIMARY KEY,
+    fk_Clientid_Client int NULL,
+    CONSTRAINT FK_User_Progress_User FOREIGN KEY(fk_Clientid_Client) REFERENCES Client (id_Client)
+);
+
+CREATE TABLE achieves
+(
+    fk_Achievementid_Achievement int,
+    fk_User_Progressid_User_Progress int,
+    PRIMARY KEY(fk_Achievementid_Achievement, fk_User_Progressid_User_Progress),
+    CONSTRAINT FK_achieves_Achievement FOREIGN KEY(fk_Achievementid_Achievement) REFERENCES Achievement (id_Achievement)
+);

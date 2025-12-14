@@ -1,0 +1,146 @@
+.aboutPage {
+  margin-top: 72px;
+}
+
+.teamContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+}
+
+.teamTitle {
+  width: 200px;
+  align-items: center;
+  display: flex;
+  background-color: #fad36d;
+}
+
+.teamTitle h2 {
+  margin: auto;
+  font-size: 48px;
+  writing-mode: vertical-lr;
+  -webkit-transform: rotate(-180deg);
+  -moz-transform: rotate(-180deg);
+  white-space: nowrap;
+}
+
+.teamMembers {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(calc(30% - 16px), 1fr));
+  gap: 64px;
+  padding: 72px 4%;
+}
+
+.product {
+  background-color: white;
+}
+
+.productContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+}
+
+.productDescr {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  line-height: 24px;
+}
+
+.productContainer p {
+  margin: 24px 5%;
+  text-align: justify;
+}
+
+.smallImage {
+  display: none;
+}
+
+.largeImage {
+  display: block;
+  height: 452px;
+}
+
+.productTitle {
+  width: 200px;
+  align-items: center;
+  display: flex;
+  background-color: #b2d3c7;
+}
+
+.productTitle h2 {
+  margin: auto;
+  font-size: 48px;
+  writing-mode: vertical-lr;
+  white-space: nowrap;
+}
+
+.productTitleBig {
+  display: flex;
+}
+
+.productTitleSmall {
+  display: none;
+}
+
+@media (max-width: 1300px) {
+  .smallImage {
+    margin: 0px 0px 0px 24px;
+    height: 240px;
+    display: block;
+  }
+
+  .largeImage {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .productDescr {
+    display: flex;
+    flex-direction: column;
+  }
+  .teamContainer {
+    display: block;
+  }
+
+  .teamTitle {
+    height: 160px;
+    width: 100%;
+  }
+
+  .teamMembers {
+    grid-template-columns: 1fr;
+  }
+
+  .teamTitle h2 {
+    writing-mode: horizontal-tb;
+    -webkit-transform: rotate(0deg);
+    -moz-transform: rotate(0deg);
+  }
+
+  .productContainer {
+    display: block;
+  }
+
+  .productTitle {
+    height: 160px;
+    width: 100%;
+  }
+
+  .productTitle h2 {
+    writing-mode: horizontal-tb;
+  }
+
+  .productTitleBig {
+    display: none;
+  }
+
+  .productTitleSmall {
+    margin-bottom: 24px;
+    display: flex;
+  }
+}
